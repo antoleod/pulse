@@ -2,4 +2,4 @@
 
 ## Deployment
 
-Live: https://antoleod.github.io/pulse/
+Live: https://oryxen.cloud/pulse/
